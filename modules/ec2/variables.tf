@@ -1,0 +1,20 @@
+variable "instance_type" {
+  description = "EC2 instance type"
+  type        = string
+  default     = "t3.micro"
+}
+
+variable "subnet_id" {
+  description = "Subnet ID where the EC2 instance will be launched"
+  type        = string
+}
+
+variable "security_group_id" {
+  description = "Security group ID for the EC2 instance"
+  type        = string
+}
+
+variable "public_key" {
+  description = "Public SSH key for EC2 key pair"
+  type        = string
+}
